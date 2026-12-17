@@ -1,0 +1,12 @@
+node_modules/
+dist/
+release/
+.env
+.env.local
+*.db
+*.sqlite
+*.sqlite3
+*.log
+coverage/
+.DS_Store
+Thumbs.db
